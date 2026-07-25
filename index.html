@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ahmed Mohamed Mohamed El-Sayed — Junior Flutter Developer specializing in high-performance cross-platform Android, iOS, Web & Desktop applications.">
+  <meta name="keywords" content="Flutter Developer, Dart, Mobile Developer, Cross-Platform, Clean Architecture, Bloc, Firebase, Ahmed Mohamed El-Sayed">
+  <meta name="author" content="Ahmed Mohamed Mohamed El-Sayed">
+  <title>Ahmed El-Sayed | Junior Flutter Developer</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS (Animate On Scroll) CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgressBar"></div>
+
+  <!-- ==========================================================================
+     HEADER & NAVIGATION
+     ========================================================================== -->
+  <header class="header">
+    <div class="container">
+      <nav class="navbar">
+        <a href="#home" class="brand-logo">
+          <div class="flutter-icon-box">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <span>Ahmed<span class="text-gradient">.dev</span></span>
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#why-flutter" class="nav-link">Why Flutter</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle theme">
+            <i class="fa-solid fa-sun"></i>
+          </button>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+       FULL-SCREEN HERO BANNER (APPLE + STRIPE + LINEAR INSPIRED)
+       ========================================================================== -->
+    <section id="home" class="hero">
+      <!-- Dynamic Background Particles -->
+      <div id="particles-js"></div>
+      
+      <!-- Dark Radial Overlay for High Readability -->
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-grid">
+          
+          <!-- Left Column: Glassmorphism Text Card -->
+          <div class="hero-text-card glass-card" data-tilt data-tilt-max="8" data-tilt-speed="400" data-tilt-glare data-tilt-max-glare="0.12">
+            <div class="hero-badge">
+              <span class="pulse-dot"></span> Available for Freelance & Remote Positions
+            </div>
+            
+            <h1 class="hero-title">
+              Hi, I'm <span class="text-gradient">Ahmed Mohamed</span>
+            </h1>
+            
+            <div class="hero-subtitle">
+              <i class="fa-brands fa-flutter"></i>
+              <span id="typed-title">Junior Flutter Developer</span>
+            </div>
+            
+            <p class="hero-bio">
+              Passionate Flutter Developer with 1 year of hands-on experience engineering high-performance cross-platform mobile & web applications with Clean Architecture, robust state management, and pixel-perfect UI designs.
+            </p>
+            
+            <div class="hero-meta">
+              <div class="meta-item"><i class="fa-solid fa-location-dot"></i> Zagazig, Egypt</div>
+              <div class="meta-item"><i class="fa-solid fa-user"></i> Age 19</div>
+              <div class="meta-item"><i class="fa-solid fa-graduation-cap"></i> AI Student @ Al-Azhar</div>
+            </div>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">
+                View Projects <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="#contact" class="btn btn-secondary">
+                Get In Touch <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <div class="social-links-bar">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="YouTube">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Profile Image Container with Glowing Conic Border & Parallax -->
+          <div class="hero-profile-wrapper">
+            <div class="profile-avatar-box" data-tilt data-tilt-max="15" data-tilt-speed="500">
+              <div class="profile-avatar-inner">
+                <img src="phoo.jpg" alt="Ahmed Mohamed Mohamed El-Sayed - Flutter Developer" class="profile-img">
+              </div>
+            </div>
+
+            <!-- Floating Tech Badges around Profile Container -->
+            <div class="profile-floating-badge pf-badge-1">
+              <i class="fa-brands fa-flutter" style="color: #00d2ff;"></i> Flutter 3.x
+            </div>
+            <div class="profile-floating-badge pf-badge-2">
+              <i class="fa-solid fa-layer-group" style="color: #7928CA;"></i> Clean Arch
+            </div>
+            <div class="profile-floating-badge pf-badge-3">
+              <i class="fa-solid fa-bolt" style="color: #f59e0b;"></i> Hot Reload 100%
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Stats Counter Strip -->
+        <div class="stats-strip" data-aos="fade-up">
+          <div class="glass-card stats-grid">
+            <div class="stat-card">
+              <div class="stat-number" data-count="1" data-suffix="+ Year">0+ Year</div>
+              <div class="stat-label">Flutter Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-count="10" data-suffix="+ Apps">0+ Apps</div>
+              <div class="stat-label">Cross-Platform Projects</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-count="100" data-suffix="% Code">0% Code</div>
+              <div class="stat-label">Clean Architecture</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-count="4" data-suffix=" Platforms">0 Platforms</div>
+              <div class="stat-label">Android, iOS, Web & Desktop</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       ABOUT ME SECTION
+       ========================================================================== -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-solid fa-user-gear"></i> Discover My Story</div>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+          <p class="section-description">
+            Passionate software developer dedicated to engineering scalable mobile applications with exceptional user experiences.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card-large" data-aos="fade-right" data-tilt data-tilt-max="5">
+            <h3>Crafting Cross-Platform Software Excellence</h3>
+            <p style="margin-top: 16px;">
+              I am a passionate <strong>Junior Flutter Developer</strong> with one year of practical experience engineering cross-platform applications across Android, iOS, Web, and Desktop platforms from a single unified Dart codebase.
+            </p>
+            <p>
+              My expertise centers on implementing <strong>Clean Architecture</strong>, MVVM patterns, responsive UI components, performance optimizations, and RESTful API integrations. I believe great software seamlessly combines high performance, usability, long-term scalability, and beautiful design.
+            </p>
+            <p>
+              Currently studying Artificial Intelligence at Al-Azhar University, I continuously refine my engineering workflow to deliver world-class products.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <div>
+                  <h4>Cross-Platform</h4>
+                  <span>Android & iOS Native</span>
+                </div>
+              </div>
+              <div class="highlight-box">
+                <i class="fa-solid fa-code"></i>
+                <div>
+                  <h4>Clean Code</h4>
+                  <span>MVVM & Clean Arch</span>
+                </div>
+              </div>
+              <div class="highlight-box">
+                <i class="fa-solid fa-gauge-high"></i>
+                <div>
+                  <h4>High Performance</h4>
+                  <span>60/120 FPS Rendering</span>
+                </div>
+              </div>
+              <div class="highlight-box">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <div>
+                  <h4>API Integration</h4>
+                  <span>REST & Firebase</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-summary-wrapper" data-aos="fade-left">
+            <div class="glass-card info-card" data-tilt data-tilt-max="5">
+              <h3 class="info-card-title"><i class="fa-solid fa-id-card"></i> Personal Details</h3>
+              <div class="personal-info-list">
+                <div class="info-row">
+                  <span class="label">Full Name:</span>
+                  <span class="value">Ahmed Mohamed Mohamed El-Sayed</span>
+                </div>
+                <div class="info-row">
+                  <span class="label">Professional Title:</span>
+                  <span class="value">Junior Flutter Developer</span>
+                </div>
+                <div class="info-row">
+                  <span class="label">Location:</span>
+                  <span class="value">Zagazig, Egypt</span>
+                </div>
+                <div class="info-row">
+                  <span class="label">Age:</span>
+                  <span class="value">19 Years</span>
+                </div>
+                <div class="info-row">
+                  <span class="label">Phone:</span>
+                  <span class="value">+20 1080216969</span>
+                </div>
+                <div class="info-row">
+                  <span class="label">Email:</span>
+                  <span class="value">skaranahmed@gmail.com</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="glass-card info-card" data-tilt data-tilt-max="5">
+              <h3 class="info-card-title"><i class="fa-solid fa-sliders"></i> Work Preferences & Languages</h3>
+              <p style="font-size: 0.9rem; color: var(--text-subtle); margin-bottom: 12px;">Work Modes Available:</p>
+              <div class="badges-group" style="margin-bottom: 20px;">
+                <span class="pill-badge"><i class="fa-solid fa-house-laptop"></i> Remote</span>
+                <span class="pill-badge"><i class="fa-solid fa-building-user"></i> Hybrid</span>
+                <span class="pill-badge purple"><i class="fa-solid fa-plane-departure"></i> Open to Relocation</span>
+              </div>
+
+              <p style="font-size: 0.9rem; color: var(--text-subtle); margin-bottom: 12px;">Languages Spoken:</p>
+              <div class="badges-group">
+                <span class="pill-badge"><i class="fa-solid fa-language"></i> Arabic (Native)</span>
+                <span class="pill-badge"><i class="fa-solid fa-globe"></i> English (Very Good)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       WHY I CHOSE FLUTTER SECTION
+       ========================================================================== -->
+    <section id="why-flutter" class="section-padding" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-brands fa-flutter"></i> Core Framework</div>
+          <h2 class="section-title">Why I Chose <span class="text-gradient">Flutter</span></h2>
+          <p class="section-description">
+            Flutter provides the speed, performance, and flexibility required to build modern software for millions of users worldwide.
+          </p>
+        </div>
+
+        <div class="why-flutter-grid">
+          <div class="glass-card why-card" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-max="8">
+            <div class="why-icon-wrap">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <h3>Cross Platform Development</h3>
+            <p>
+              Flutter allows me to engineer native Android, iOS, Web, and Desktop applications from a single unified Dart codebase, drastically reducing time-to-market while ensuring absolute feature parity.
+            </p>
+          </div>
+
+          <div class="glass-card why-card" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-max="8">
+            <div class="why-icon-wrap">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3>High Performance</h3>
+            <p>
+              Flutter compiles directly to native ARM machine code using Skia and Impeller rendering engines, delivering smooth 60fps to 120fps animations and near-native runtime performance.
+            </p>
+          </div>
+
+          <div class="glass-card why-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="8">
+            <div class="why-icon-wrap">
+              <i class="fa-solid fa-fire"></i>
+            </div>
+            <h3>Fast Development</h3>
+            <p>
+              Stateful Hot Reload dramatically increases developer velocity by allowing instant code execution and UI updates without losing application state during rapid iteration.
+            </p>
+          </div>
+
+          <div class="glass-card why-card" data-aos="fade-up" data-aos-delay="400" data-tilt data-tilt-max="8">
+            <div class="why-icon-wrap">
+              <i class="fa-solid fa-cubes"></i>
+            </div>
+            <h3>Complete UI Control</h3>
+            <p>
+              Flutter's widget-based architecture offers full pixel-level control, enabling highly customizable, responsive, and visually consistent user interfaces across every device screen size.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       TECHNICAL SKILLS SECTION
+       ========================================================================== -->
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-solid fa-gears"></i> Technical Expertise</div>
+          <h2 class="section-title">Technical <span class="text-gradient">Skills</span></h2>
+          <p class="section-description">
+            Comprehensive skill set built around modern cross-platform engineering, state management, databases, and architectural standards.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Category 1: Language -->
+          <div class="glass-card skill-category-card" data-aos="zoom-in" data-tilt data-tilt-max="6">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Programming Language</h3>
+            </div>
+            <div class="skill-items-wrap">
+              <div class="skill-tag"><i class="fa-solid fa-terminal"></i> Dart</div>
+            </div>
+          </div>
+
+          <!-- Category 2: State Management -->
+          <div class="glass-card skill-category-card" data-aos="zoom-in" data-aos-delay="100" data-tilt data-tilt-max="6">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-diagram-project"></i></div>
+              <h3>State Management</h3>
+            </div>
+            <div class="skill-items-wrap">
+              <div class="skill-tag"><i class="fa-solid fa-cubes"></i> Provider</div>
+              <div class="skill-tag"><i class="fa-solid fa-shield-halved"></i> Bloc</div>
+              <div class="skill-tag"><i class="fa-solid fa-water"></i> Riverpod</div>
+              <div class="skill-tag"><i class="fa-solid fa-bolt"></i> GetX</div>
+            </div>
+          </div>
+
+          <!-- Category 3: Database -->
+          <div class="glass-card skill-category-card" data-aos="zoom-in" data-aos-delay="200" data-tilt data-tilt-max="6">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-database"></i></div>
+              <h3>Database & Storage</h3>
+            </div>
+            <div class="skill-items-wrap">
+              <div class="skill-tag"><i class="fa-solid fa-fire"></i> Firebase</div>
+              <div class="skill-tag"><i class="fa-solid fa-database"></i> SQLite</div>
+              <div class="skill-tag"><i class="fa-solid fa-box-archive"></i> Hive</div>
+              <div class="skill-tag"><i class="fa-solid fa-key"></i> Shared Preferences</div>
+              <div class="skill-tag"><i class="fa-solid fa-bolt"></i> Supabase</div>
+              <div class="skill-tag"><i class="fa-solid fa-cloud"></i> Appwrite</div>
+            </div>
+          </div>
+
+          <!-- Category 4: Backend Integration -->
+          <div class="glass-card skill-category-card" data-aos="zoom-in" data-aos-delay="100" data-tilt data-tilt-max="6">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-network-wired"></i></div>
+              <h3>Backend Integration</h3>
+            </div>
+            <div class="skill-items-wrap">
+              <div class="skill-tag"><i class="fa-solid fa-cloud-arrow-down"></i> REST API</div>
+              <div class="skill-tag"><i class="fa-solid fa-diagram-next"></i> GraphQL</div>
+            </div>
+          </div>
+
+          <!-- Category 5: Architecture -->
+          <div class="glass-card skill-category-card" data-aos="zoom-in" data-aos-delay="200" data-tilt data-tilt-max="6">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-sitemap"></i></div>
+              <h3>Architecture</h3>
+            </div>
+            <div class="skill-items-wrap">
+              <div class="skill-tag"><i class="fa-solid fa-layer-group"></i> Clean Architecture</div>
+              <div class="skill-tag"><i class="fa-solid fa-shapes"></i> MVVM Pattern</div>
+            </div>
+          </div>
+
+          <!-- Category 6: Flutter Development -->
+          <div class="glass-card skill-category-card" data-aos="zoom-in" data-aos-delay="300" data-tilt data-tilt-max="6">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-brands fa-flutter"></i></div>
+              <h3>Flutter Development</h3>
+            </div>
+            <div class="skill-items-wrap">
+              <div class="skill-tag"><i class="fa-solid fa-mobile-screen"></i> Responsive UI</div>
+              <div class="skill-tag"><i class="fa-solid fa-wand-magic-sparkles"></i> Animations</div>
+              <div class="skill-tag"><i class="fa-solid fa-paintbrush"></i> Custom Paint</div>
+              <div class="skill-tag"><i class="fa-solid fa-map-location-dot"></i> Google Maps</div>
+              <div class="skill-tag"><i class="fa-solid fa-credit-card"></i> Payment Integration</div>
+              <div class="skill-tag"><i class="fa-solid fa-bell"></i> Push Notifications</div>
+              <div class="skill-tag"><i class="fa-solid fa-language"></i> Localization</div>
+              <div class="skill-tag"><i class="fa-solid fa-moon"></i> Dark Mode</div>
+            </div>
+          </div>
+
+          <!-- Category 7: Tools -->
+          <div class="glass-card skill-category-card" style="grid-column: span 3;" data-aos="fade-up" data-tilt data-tilt-max="4">
+            <div class="category-header">
+              <div class="category-icon"><i class="fa-solid fa-wrench"></i></div>
+              <h3>Tools & Ecosystem</h3>
+            </div>
+            <div class="skill-items-wrap">
+              <div class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git</div>
+              <div class="skill-tag"><i class="fa-brands fa-github"></i> GitHub</div>
+              <div class="skill-tag"><i class="fa-brands fa-android"></i> Android Studio</div>
+              <div class="skill-tag"><i class="fa-solid fa-code"></i> VS Code</div>
+              <div class="skill-tag"><i class="fa-brands fa-figma"></i> Figma</div>
+              <div class="skill-tag"><i class="fa-solid fa-paper-plane"></i> Postman</div>
+              <div class="skill-tag"><i class="fa-solid fa-infinity"></i> CI/CD Pipelines</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       PROJECTS SECTION
+       ========================================================================== -->
+    <section id="projects" class="section-padding" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-solid fa-folder-open"></i> Portfolio Showcase</div>
+          <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
+          <p class="section-description">
+            Real-world cross-platform applications built with clean architecture, robust state management, and modern user experience.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-max="8">
+            <div class="project-img-wrapper">
+              <img src="ecommerce.jpg" alt="E-Commerce Application Mockup" class="project-img">
+              <div class="project-img-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">E-Commerce Application</h3>
+              <p class="project-desc">
+                A modern shopping application that delivers a seamless and intuitive online purchasing experience with stateful shopping cart, live order tracking, and product search.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-badge">Flutter</span>
+                <span class="tech-badge">Bloc</span>
+                <span class="tech-badge">REST API</span>
+                <span class="tech-badge">Firebase</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#contact" class="btn btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-max="8">
+            <div class="project-img-wrapper">
+              <img src="custom_apps.jpg" alt="Custom Mobile Applications Mockup" class="project-img">
+              <div class="project-img-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Custom Mobile Applications</h3>
+              <p class="project-desc">
+                Developed multiple Flutter applications tailored to clients' specific business requirements, focusing on performance, long-term scalability, and Clean Architecture.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-badge">Flutter</span>
+                <span class="tech-badge">Clean Architecture</span>
+                <span class="tech-badge">MVVM</span>
+                <span class="tech-badge">Provider</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#contact" class="btn btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="glass-card project-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="8">
+            <div class="project-img-wrapper">
+              <img src="responsive_ui.jpg" alt="Responsive UI Development Mockup" class="project-img">
+              <div class="project-img-overlay"></div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Responsive UI Development</h3>
+              <p class="project-desc">
+                Designed and implemented beautiful, responsive, and modern Flutter user interfaces optimized across desktop, tablet, and mobile platforms.
+              </p>
+              <div class="project-tech-tags">
+                <span class="tech-badge">Flutter Web</span>
+                <span class="tech-badge">Desktop</span>
+                <span class="tech-badge">Custom Paint</span>
+                <span class="tech-badge">Animations</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                  <i class="fa-brands fa-github"></i> GitHub
+                </a>
+                <a href="#contact" class="btn btn-primary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       EXPERIENCE & EDUCATION & COURSES
+       ========================================================================== -->
+    <section id="experience" class="section-padding">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-solid fa-user-check"></i> Background</div>
+          <h2 class="section-title">Experience & <span class="text-gradient">Education</span></h2>
+          <p class="section-description">
+            My professional career path, academic background in Artificial Intelligence, and certified coursework.
+          </p>
+        </div>
+
+        <div class="timeline-dual-grid">
+          <!-- Experience Column -->
+          <div data-aos="fade-right">
+            <h3 class="timeline-column-title"><i class="fa-solid fa-briefcase"></i> Work Experience</h3>
+            <div class="timeline-vertical">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-content-card" data-tilt data-tilt-max="5">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-role">Junior Flutter Developer</h4>
+                      <div class="timeline-company">Freelance Developer</div>
+                    </div>
+                    <span class="timeline-date">2025 — Present</span>
+                  </div>
+                  <ul class="timeline-bullet-list">
+                    <li>Developed Flutter applications for real clients across various industries.</li>
+                    <li>Built scalable and maintainable cross-platform mobile applications.</li>
+                    <li>Integrated REST APIs and Firebase backend services.</li>
+                    <li>Optimized application performance and memory usage.</li>
+                    <li>Applied Clean Architecture and MVVM design patterns.</li>
+                    <li>Delivered client projects independently from planning to final deployment.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education & Courses Column -->
+          <div data-aos="fade-left">
+            <h3 class="timeline-column-title"><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+            <div class="timeline-vertical">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="glass-card timeline-content-card" data-tilt data-tilt-max="5">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-role">Al-Azhar University</h4>
+                      <div class="timeline-company">Faculty of Computers & Artificial Intelligence</div>
+                    </div>
+                    <span class="timeline-date">Second Year</span>
+                  </div>
+                  <p style="font-size: 0.95rem; color: var(--text-muted); margin-top: 10px;">
+                    <strong>Department:</strong> Artificial Intelligence<br>
+                    <strong>Academic Grade:</strong> Very Good
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Courses Section -->
+            <div class="glass-card courses-card-box" data-tilt data-tilt-max="5">
+              <h4 style="font-size: 1.1rem; color: var(--flutter-sky);"><i class="fa-solid fa-certificate"></i> Specialized Courses</h4>
+              <div class="courses-badges-flex">
+                <div class="course-badge-item">
+                  <i class="fa-solid fa-award"></i> Udemy Certified
+                </div>
+                <div class="course-badge-item">
+                  <i class="fa-solid fa-award"></i> Coursera Certified
+                </div>
+                <div class="course-badge-item">
+                  <i class="fa-solid fa-award"></i> ITI (Information Technology Institute)
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       WORKING STYLE / WORKFLOW
+       ========================================================================== -->
+    <section id="workflow" class="section-padding" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-solid fa-diagram-project"></i> Methodology</div>
+          <h2 class="section-title">Development <span class="text-gradient">Workflow</span></h2>
+          <p class="section-description">
+            A structured 7-step development pipeline designed to deliver scalable software solutions efficiently.
+          </p>
+        </div>
+
+        <div class="workflow-pipeline">
+          <div class="glass-card workflow-step-card" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-max="10">
+            <div class="step-number">1</div>
+            <i class="fa-solid fa-clipboard-list"></i>
+            <h4>Planning</h4>
+          </div>
+          <div class="glass-card workflow-step-card" data-aos="fade-up" data-aos-delay="150" data-tilt data-tilt-max="10">
+            <div class="step-number">2</div>
+            <i class="fa-solid fa-pen-ruler"></i>
+            <h4>UI Design</h4>
+          </div>
+          <div class="glass-card workflow-step-card" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-max="10">
+            <div class="step-number">3</div>
+            <i class="fa-solid fa-sitemap"></i>
+            <h4>Architecture</h4>
+          </div>
+          <div class="glass-card workflow-step-card" data-aos="fade-up" data-aos-delay="250" data-tilt data-tilt-max="10">
+            <div class="step-number">4</div>
+            <i class="fa-solid fa-code"></i>
+            <h4>Development</h4>
+          </div>
+          <div class="glass-card workflow-step-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="10">
+            <div class="step-number">5</div>
+            <i class="fa-solid fa-vial-circle-check"></i>
+            <h4>Testing</h4>
+          </div>
+          <div class="glass-card workflow-step-card" data-aos="fade-up" data-aos-delay="350" data-tilt data-tilt-max="10">
+            <div class="step-number">6</div>
+            <i class="fa-solid fa-rocket"></i>
+            <h4>Deployment</h4>
+          </div>
+          <div class="glass-card workflow-step-card" data-aos="fade-up" data-aos-delay="400" data-tilt data-tilt-max="10">
+            <div class="step-number">7</div>
+            <i class="fa-solid fa-shield-cat"></i>
+            <h4>Maintenance</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       BIGGEST CHALLENGES SECTION
+       ========================================================================== -->
+    <section id="challenges" class="section-padding">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-solid fa-lightbulb"></i> Problem Solving</div>
+          <h2 class="section-title">Biggest <span class="text-gradient">Challenges</span> Handled</h2>
+          <p class="section-description">
+            Overcoming complex software engineering hurdles through disciplined problem-solving and architectural rigor.
+          </p>
+        </div>
+
+        <div class="challenges-grid">
+          <div class="glass-card challenge-card" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-max="8">
+            <div class="challenge-icon-box">
+              <i class="fa-solid fa-cubes-stacked"></i>
+            </div>
+            <h3>Efficient State Management</h3>
+            <p>
+              Mastered state flow separation using Bloc and Provider patterns, avoiding unnecessary widget rebuilds and maintaining high-speed responsiveness across complex application trees.
+            </p>
+          </div>
+
+          <div class="glass-card challenge-card" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-max="8">
+            <div class="challenge-icon-box">
+              <i class="fa-solid fa-bolt-lightning"></i>
+            </div>
+            <h3>Performance Optimization</h3>
+            <p>
+              Eliminated frame drops by profiling Flutter DevTools, optimizing image caching, minimizing heavy computations on the main thread, and leveraging lazy-loaded lists.
+            </p>
+          </div>
+
+          <div class="glass-card challenge-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="8">
+            <div class="challenge-icon-box">
+              <i class="fa-solid fa-cloud-arrow-down"></i>
+            </div>
+            <h3>REST API Integration</h3>
+            <p>
+              Architected robust Dio and HTTP networking repositories with custom interceptors, automated token refresh logic, offline caching, and graceful error handling.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       SERVICES SECTION
+       ========================================================================== -->
+    <section id="services" class="section-padding" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-solid fa-hand-holding-hand"></i> What I Offer</div>
+          <h2 class="section-title">My <span class="text-gradient">Services</span></h2>
+          <p class="section-description">
+            Tailored software development solutions engineered to bring client vision into high-performing reality.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="100" data-tilt data-tilt-max="8">
+            <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>Flutter Mobile Development</h3>
+            <p>Building high-performance native iOS and Android applications with clean Dart code and modern state management.</p>
+          </div>
+
+          <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="150" data-tilt data-tilt-max="8">
+            <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Cross Platform Applications</h3>
+            <p>Delivering unified application experiences across Android, iOS, Web, and Desktop from a single scalable codebase.</p>
+          </div>
+
+          <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="200" data-tilt data-tilt-max="8">
+            <div class="service-icon"><i class="fa-solid fa-object-group"></i></div>
+            <h3>Responsive UI Development</h3>
+            <p>Crafting adaptable user interfaces optimized for fluid rendering across all screen resolutions and orientations.</p>
+          </div>
+
+          <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="250" data-tilt data-tilt-max="8">
+            <div class="service-icon"><i class="fa-solid fa-fire"></i></div>
+            <h3>Firebase Integration</h3>
+            <p>Integrating Firestore, Realtime Database, Authentication, Cloud Functions, and Analytics for full-stack apps.</p>
+          </div>
+
+          <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="300" data-tilt data-tilt-max="8">
+            <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
+            <h3>REST API Integration</h3>
+            <p>Connecting mobile applications to backend RESTful microservices with offline caching and security protocols.</p>
+          </div>
+
+          <div class="glass-card service-card" data-aos="fade-up" data-aos-delay="350" data-tilt data-tilt-max="8">
+            <div class="service-icon"><i class="fa-solid fa-gauge-high"></i></div>
+            <h3>App Performance Optimization</h3>
+            <p>Profiling app metrics, optimizing memory allocations, reducing APK/IPA bundle sizes, and achieving 60/120 FPS.</p>
+          </div>
+
+          <div class="glass-card service-card" style="grid-column: span 3;" data-aos="fade-up" data-tilt data-tilt-max="4">
+            <div class="service-icon"><i class="fa-brands fa-figma"></i></div>
+            <h3>UI Implementation from Figma</h3>
+            <p>Transforming complex Figma and Adobe XD UI/UX designs into pixel-perfect, highly responsive Flutter widget structures with custom animations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       CAREER OBJECTIVE SECTION
+       ========================================================================== -->
+    <section id="objective" class="section-padding">
+      <div class="container">
+        <div class="glass-card career-objective-card" data-aos="zoom-in" data-tilt data-tilt-max="5">
+          <div class="objective-flex">
+            <div class="objective-icon-wrap">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <div class="objective-content">
+              <div class="section-subtitle" style="margin-bottom: 8px;"><i class="fa-solid fa-rocket"></i> Career Objective</div>
+              <h3>Long-Term Vision</h3>
+              <p>
+                My ambition is to join a global technology company such as <strong>Microsoft</strong> as a Flutter Developer, where I can contribute to building world-class applications, collaborate with experienced engineers, continuously expand my technical expertise, and create software that positively impacts millions of users worldwide.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+       CONTACT SECTION
+       ========================================================================== -->
+    <section id="contact" class="section-padding" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <div class="section-subtitle"><i class="fa-solid fa-comments"></i> Get In Touch</div>
+          <h2 class="section-title">Contact <span class="text-gradient">Me</span></h2>
+          <p class="section-description">
+            Have a project in mind, need a freelance Flutter developer, or want to discuss career opportunities? Feel free to connect!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Column -->
+          <div class="contact-info-column" data-aos="fade-right">
+            <div class="glass-card contact-detail-card" data-tilt data-tilt-max="5">
+              <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="detail-text">
+                <h4>Phone Number</h4>
+                <p>+20 1080216969</p>
+              </div>
+            </div>
+
+            <div class="glass-card contact-detail-card" data-tilt data-tilt-max="5">
+              <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="detail-text">
+                <h4>Email Address</h4>
+                <p>skaranahmed@gmail.com</p>
+              </div>
+            </div>
+
+            <div class="glass-card contact-detail-card" data-tilt data-tilt-max="5">
+              <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="detail-text">
+                <h4>Location</h4>
+                <p>Zagazig, Egypt</p>
+              </div>
+            </div>
+
+            <div class="glass-card" style="padding: 24px;" data-tilt data-tilt-max="5">
+              <h4 style="font-size: 0.9rem; color: var(--text-subtle); margin-bottom: 14px; text-transform: uppercase;">Connect via Social Media</h4>
+              <div class="social-links-bar" style="justify-content: flex-start;">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="YouTube">
+                  <i class="fa-brands fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form Column -->
+          <div class="glass-card contact-form-card" data-aos="fade-left" data-tilt data-tilt-max="5">
+            <h3 style="font-size: 1.3rem; margin-bottom: 20px;">Send Me a Message</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="formName" class="form-label">Your Name</label>
+                <input type="text" id="formName" class="form-input" placeholder="e.g. John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="formEmail" class="form-label">Your Email</label>
+                <input type="email" id="formEmail" class="form-input" placeholder="e.g. john@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="formSubject" class="form-label">Subject</label>
+                <input type="text" id="formSubject" class="form-input" placeholder="e.g. Mobile App Development Project" required>
+              </div>
+              <div class="form-group">
+                <label for="formMessage" class="form-label">Message</label>
+                <textarea id="formMessage" class="form-input" placeholder="Describe your project or inquiry..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary form-submit-btn">
+                Send Message <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification Alert -->
+  <div class="toast-msg" id="toastMsg">
+    <i class="fa-solid fa-circle-check"></i>
+    <span class="toast-text">Message sent successfully!</span>
+  </div>
+
+  <!-- ==========================================================================
+     FOOTER (APPLE + STRIPE + LINEAR INSPIRED)
+     ========================================================================== -->
+  <footer class="footer" data-aos="fade-up" data-aos-duration="1000">
+    <!-- Thin Animated Gradient Line Above Footer -->
+    <div class="footer-gradient-line"></div>
+
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-tagline-wrapper glass-card">
+          <span class="footer-icon-box"><i class="fa-solid fa-code"></i></span>
+          <span class="footer-text-prefix">Designed & Developed by Developer :</span>
+          <span class="footer-dev-name">ENG. AHMED MOHAMED</span>
+          <span class="footer-heart-box"><i class="fa-solid fa-heart"></i></span>
+        </div>
+
+        <p class="footer-copyright">
+          Copyright © 2026 <strong>Ahmed Mohamed Mohamed El-Sayed</strong>. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <a href="#home" class="back-to-top-btn" id="backToTopBtn" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+  <!-- External Libraries: Particles.js, GSAP, Typed.js, Vanilla Tilt, AOS -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+  <!-- Custom Main JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
